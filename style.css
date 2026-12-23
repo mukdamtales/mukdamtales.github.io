@@ -7,7 +7,7 @@ a{color:var(--accent)}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 .top{position:sticky;top:0;z-index:5;background:rgba(243,230,207,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
-.brand{font-family:var(--display);font-weight:700;font-size:1.25rem;color:var(--ink);text-decoration:none}
+.brand{font-family:var(--display);font-weight:700;font-size:1.25rem;white-space:nowrap;color:var(--ink);text-decoration:none}
 nav{display:flex;gap:18px;flex-wrap:wrap}
 nav a{color:var(--ink);text-decoration:none;font-size:.98rem}
 nav a:hover{color:var(--accent)}
